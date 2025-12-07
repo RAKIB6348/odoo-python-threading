@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+   <!--    Added a button to test thread in sale.order-->
+   <record id="view_sale_order_form_custom_thread" model="ir.ui.view">
+       <field name="name">sale.order.form.custom.thread</field>
+       <field name="model">sale.order</field>
+       <field name="inherit_id" ref="sale.view_order_form"/>
+       <field name="arch" type="xml">
+           <xpath expr="//button[@name='action_confirm']" position="after">
+               <button name="action_thread" type="object" string="Test Thread"
+                       class="oe_highlight"/>
+           </xpath>
+       </field>
+   </record>
+</odoo>
